@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Политика обработки персональных данных</title>
+<style>:root{--bg:#FFF7F9;--ink:#3A1F2B;color-scheme:light}@media (prefers-color-scheme:dark){:root{--bg:#1E1118;--ink:#FCEFF4;color-scheme:dark}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.65 system-ui,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2rem 1.25rem 4rem;overflow-wrap:anywhere}
+h1{font-size:1.7rem;line-height:1.2}h2{font-size:1.25rem;margin-top:2rem}p{margin:.6rem 0}a{color:inherit}</style></head>
+<body><main>
+<p><a href="/">← На главную</a></p>
+<h1>Политика обработки персональных данных</h1>
+<div id="policy"><p>Загружаем текст…</p></div>
+<h2>Файлы cookie</h2>
+<p>Сайт сам по себе не использует cookie и не собирает данные о посетителях. В памяти браузера сохраняется только ваш выбор в окне о cookie. Если на сайте будут подключены сервисы статистики, они начнут работать только после вашего согласия. Изменить решение можно в любой момент, очистив данные сайта в настройках браузера.</p>
+</main>
+<script>
+// Текст политики лежит в файле policy.txt рядом с этой страницей (кодировка UTF-8).
+const box=document.getElementById("policy"),o=location.origin;
+fetch("policy.txt").then(r=>{if(!r.ok)throw 0;return r.text()}).then(txt=>{
+  box.textContent="";
+  txt.replace(/https?:\/\/[^\s]*workers\.dev\/#contact\/privacy/g,o+"/privacy.html")   // адреса демо заменяются на адрес этого сайта
+     .replace(/https?:\/\/[^\s]*workers\.dev\/#contact/g,o+"/")
+     .split("\n").forEach((raw,i)=>{
+    const t=raw.trim();if(!t||(i<=1&&/^Политика/.test(t)))return;
+    const el=document.createElement(/^\d{1,2}\.\s/.test(t)?"h2":"p");
+    el.textContent=t;box.appendChild(el);
+  });
+}).catch(()=>{box.innerHTML="<p>Не удалось загрузить текст политики. Напишите нам на почту, указанную на сайте.</p>"});
+</script>
+</body></html>

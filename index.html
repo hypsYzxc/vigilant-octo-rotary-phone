@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Лепесток — студия маникюра</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFF7F9;--ink:#3A1F2B;--accent:#D6336C;--on-accent:#fff;--card:#fff;--muted:#7A5A68;--line:#F3D3DE;--flower:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIj48ZGVmcz48cmFkaWFsR3JhZGllbnQgaWQ9ImEiIGN4PSIuNSIgY3k9Ii45IiByPSIuOSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjRjdBOEM0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRkZFM0VDIi8+PC9yYWRpYWxHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9ImIiIGN4PSIuNSIgY3k9Ii45IiByPSIuOSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjRTg2MDhBIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRkJDM0Q2Ii8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PGcgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLW9wYWNpdHk9Ii44Ij48ZWxsaXBzZSBjeD0iMTAwIiBjeT0iNDYiIHJ4PSIyMSIgcnk9IjQyIiB0cmFuc2Zvcm09InJvdGF0ZSgwIDEwMCAxMDApIiBmaWxsPSJ1cmwoI2EpIi8+PGVsbGlwc2UgY3g9IjEwMCIgY3k9IjQ2IiByeD0iMjEiIHJ5PSI0MiIgdHJhbnNmb3JtPSJyb3RhdGUoNDUgMTAwIDEwMCkiIGZpbGw9InVybCgjYSkiLz48ZWxsaXBzZSBjeD0iMTAwIiBjeT0iNDYiIHJ4PSIyMSIgcnk9IjQyIiB0cmFuc2Zvcm09InJvdGF0ZSg5MCAxMDAgMTAwKSIgZmlsbD0idXJsKCNhKSIvPjxlbGxpcHNlIGN4PSIxMDAiIGN5PSI0NiIgcng9IjIxIiByeT0iNDIiIHRyYW5zZm9ybT0icm90YXRlKDEzNSAxMDAgMTAwKSIgZmlsbD0idXJsKCNhKSIvPjxlbGxpcHNlIGN4PSIxMDAiIGN5PSI0NiIgcng9IjIxIiByeT0iNDIiIHRyYW5zZm9ybT0icm90YXRlKDE4MCAxMDAgMTAwKSIgZmlsbD0idXJsKCNhKSIvPjxlbGxpcHNlIGN4PSIxMDAiIGN5PSI0NiIgcng9IjIxIiByeT0iNDIiIHRyYW5zZm9ybT0icm90YXRlKDIyNSAxMDAgMTAwKSIgZmlsbD0idXJsKCNhKSIvPjxlbGxpcHNlIGN4PSIxMDAiIGN5PSI0NiIgcng9IjIxIiByeT0iNDIiIHRyYW5zZm9ybT0icm90YXRlKDI3MCAxMDAgMTAwKSIgZmlsbD0idXJsKCNhKSIvPjxlbGxpcHNlIGN4PSIxMDAiIGN5PSI0NiIgcng9IjIxIiByeT0iNDIiIHRyYW5zZm9ybT0icm90YXRlKDMxNSAxMDAgMTAwKSIgZmlsbD0idXJsKCNhKSIvPjxlbGxpcHNlIGN4PSIxMDAiIGN5PSI2MiIgcng9IjE0IiByeT0iMjgiIHRyYW5zZm9ybT0icm90YXRlKDIyLjUgMTAwIDEwMCkiIGZpbGw9InVybCgjYikiLz48ZWxsaXBzZSBjeD0iMTAwIiBjeT0iNjIiIHJ4PSIxNCIgcnk9IjI4IiB0cmFuc2Zvcm09InJvdGF0ZSg2Ny41IDEwMCAxMDApIiBmaWxsPSJ1cmwoI2IpIi8+PGVsbGlwc2UgY3g9IjEwMCIgY3k9IjYyIiByeD0iMTQiIHJ5PSIyOCIgdHJhbnNmb3JtPSJyb3RhdGUoMTEyLjUgMTAwIDEwMCkiIGZpbGw9InVybCgjYikiLz48ZWxsaXBzZSBjeD0iMTAwIiBjeT0iNjIiIHJ4PSIxNCIgcnk9IjI4IiB0cmFuc2Zvcm09InJvdGF0ZSgxNTcuNSAxMDAgMTAwKSIgZmlsbD0idXJsKCNiKSIvPjxlbGxpcHNlIGN4PSIxMDAiIGN5PSI2MiIgcng9IjE0IiByeT0iMjgiIHRyYW5zZm9ybT0icm90YXRlKDIwMi41IDEwMCAxMDApIiBmaWxsPSJ1cmwoI2IpIi8+PGVsbGlwc2UgY3g9IjEwMCIgY3k9IjYyIiByeD0iMTQiIHJ5PSIyOCIgdHJhbnNmb3JtPSJyb3RhdGUoMjQ3LjUgMTAwIDEwMCkiIGZpbGw9InVybCgjYikiLz48ZWxsaXBzZSBjeD0iMTAwIiBjeT0iNjIiIHJ4PSIxNCIgcnk9IjI4IiB0cmFuc2Zvcm09InJvdGF0ZSgyOTIuNSAxMDAgMTAwKSIgZmlsbD0idXJsKCNiKSIvPjxlbGxpcHNlIGN4PSIxMDAiIGN5PSI2MiIgcng9IjE0IiByeT0iMjgiIHRyYW5zZm9ybT0icm90YXRlKDMzNy41IDEwMCAxMDApIiBmaWxsPSJ1cmwoI2IpIi8+PC9nPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMCIgcj0iMTUiIGZpbGw9IiNGRkQyN0EiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9IjE1IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLW9wYWNpdHk9Ii43Ii8+PC9zdmc+);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="dark"]{--bg:#1E1118;--ink:#FCEFF4;--accent:#FF7FA8;--on-accent:#2A0F1A;--card:#2A1722;--muted:#D1A9B9;--line:#4A2B3A;color-scheme:dark}
+html{scroll-padding-top:4.5rem;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 Onest,Georgia,serif}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:2px solid var(--ink)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:.8rem;padding-bottom:.8rem;gap:1rem;flex-wrap:wrap}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.logo{font:800 1.25rem "Playfair Display",Georgia,serif;letter-spacing:-.02em}
+nav{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:3px;text-underline-offset:4px}
+.theme{background:none;border:2px solid var(--ink);color:var(--ink);border-radius:999px;padding:.25rem .8rem;font:500 .9rem Onest,sans-serif;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.hero{padding:3rem 0 4rem;position:relative;overflow:hidden}
+h1{font:800 clamp(2.6rem,9vw,6.5rem)/.95 "Playfair Display",Georgia,serif;letter-spacing:-.04em;margin:0 0 1.5rem;max-width:12ch;position:relative;z-index:1}
+.wheel{position:absolute;right:-5rem;top:0;width:min(26rem,60vw);color:var(--accent);transform:rotate(calc(var(--rot,0)*1deg))}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.wheel{animation:none}html{scroll-behavior:auto}}
+.hero>p,.hero>.row{position:relative;z-index:1}
+.lead{max-width:34rem;color:var(--muted);font-size:1.2rem}
+.row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);font:600 1rem Onest,sans-serif;padding:.9rem 1.6rem;border-radius:999px;text-decoration:none;border:2px solid var(--accent);cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--ink)}
+.stats{display:flex;gap:2.5rem;flex-wrap:wrap;margin-top:2.5rem;position:relative;z-index:1}
+.stats b{display:block;font:800 2rem "Playfair Display",sans-serif;letter-spacing:-.03em}
+.stats span{color:var(--muted)}
+h2{font:600 clamp(1.6rem,4vw,2.4rem)/1.1 "Playfair Display",Georgia,serif;letter-spacing:-.03em;margin:0 0 1.5rem}
+section{padding:3rem 0;border-top:2px solid var(--ink)}
+.grid2{display:grid;gap:2rem;grid-template-columns:1.4fr 1fr}
+@media (max-width:760px){.grid2{grid-template-columns:1fr}.wheel{opacity:.3}}
+.chip{display:flex;align-items:center;gap:1rem;background:var(--card);border:2px solid var(--line);border-radius:.75rem;padding:.9rem 1rem;margin-bottom:.6rem}
+.chip:has(input:checked){border-color:var(--ink);background:var(--accent);color:var(--on-accent)}
+.chip label{display:flex;align-items:center;flex:1;cursor:pointer;gap:.75rem}
+.chip input{accent-color:var(--ink);width:1.1rem;height:1.1rem}
+.chip .p{font-weight:600;white-space:nowrap}
+.total{background:var(--ink);color:var(--bg);border-radius:1rem;padding:1.75rem;align-self:start}
+.total .sum{font:800 3rem/1 "Playfair Display",sans-serif;letter-spacing:-.04em}
+.total p{margin:.5rem 0 0;opacity:.85}
+.revs{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+blockquote{margin:0;background:var(--card);border:2px solid var(--line);border-radius:.75rem;padding:1.2rem}
+blockquote footer{margin-top:.6rem;color:var(--muted);font-size:.95rem}
+details{background:var(--card);border:2px solid var(--line);border-radius:.75rem;padding:.9rem 1.1rem;margin-bottom:.6rem}
+summary{cursor:pointer;font-weight:600}
+details p{margin:.6rem 0 0;color:var(--muted)}
+form{display:grid;gap:1rem}
+label.f{display:grid;gap:.3rem;font-weight:500}
+input[type=text],input[type=tel],input[type=email],input[type=date],select,textarea{font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:.6rem;padding:.7rem .8rem;width:100%}
+input:invalid:not(:placeholder-shown){border-color:var(--accent)}
+.two{display:grid;gap:1rem;grid-template-columns:1fr 1fr}
+@media (max-width:520px){.two{grid-template-columns:1fr}}
+.cbox{display:flex;gap:.6rem;align-items:center;font-weight:400}
+.cbox input{accent-color:var(--accent);width:1.1rem;height:1.1rem}
+.contacts{background:var(--card);border:2px solid var(--line);border-radius:1rem;padding:1.5rem;align-self:start}
+.contacts dl{display:grid;grid-template-columns:auto 1fr;gap:.5rem 1.2rem;margin:0 0 1rem}
+.contacts dt{color:var(--muted)}.contacts dd{margin:0;font-weight:500}
+.contacts a{color:var(--ink);text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
+.today{display:inline-block;margin-bottom:1rem;padding:.3rem .8rem;border-radius:999px;background:var(--ink);color:var(--bg);font-size:.95rem}
+.done{background:var(--ink);color:var(--bg);border-radius:1rem;padding:1.5rem;margin-top:1rem}
+.done h3{margin:0 0 .5rem;font:600 1.3rem "Playfair Display",sans-serif}
+.done ul{margin:.5rem 0;padding-left:1.2rem}
+.cbox a{color:var(--ink)}
+.cookie{position:fixed;left:1rem;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));max-width:40rem;margin:0 auto;background:var(--card);border:2px solid var(--ink);border-radius:1rem;padding:1rem 1.2rem;z-index:8}
+.cookie p{margin:0 0 .6rem}.cookie .row{margin-top:0}.cookie .btn{padding:.6rem 1.2rem}
+.toast{z-index:10;position:fixed;left:50%;bottom:calc(1.2rem + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:.7rem 1.2rem;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:9}
+.toast.on{opacity:1}
+.foot{padding:2rem 0 3rem;color:var(--muted);border-top:2px solid var(--ink)}
+
+/* ---- scroll experience ---- */
+section{padding:clamp(3rem,8vw,5.5rem) 0}
+.hero{min-height:82vh;display:flex;flex-direction:column;justify-content:center}
+.hero h1,.hero .lead,.hero .row,.stats{animation:up .9s cubic-bezier(.2,.7,.2,1) backwards}
+.hero .lead{animation-delay:.12s}.hero .row{animation-delay:.24s}.stats{animation-delay:.36s}
+@keyframes up{from{opacity:0;transform:translateY(28px)}}
+.rv{opacity:0}.rv.in{opacity:1;animation:up .8s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:var(--d,0s)}
+.prog{position:absolute;left:0;bottom:-2px;height:4px;background:var(--accent);width:calc(var(--p,0)*100%)}
+.btn{transition:transform .2s}.btn:hover{transform:translateY(-2px)}
+.marq{overflow:hidden;border-block:2px solid var(--ink);padding:.8rem 0;margin-top:1rem}
+.mq{display:flex;gap:2.5rem;width:max-content;animation:mq 30s linear infinite;font:800 1.4rem "Playfair Display",Georgia,serif;letter-spacing:-.02em;text-transform:uppercase}
+.mq span::after{content:"✦";margin-left:2.5rem;color:var(--accent)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.eyebrow{font:600 .8rem Onest,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:.8rem}
+.eyebrow::before{content:"";display:inline-block;width:.6rem;height:.6rem;background:var(--accent);border-radius:50%;margin-right:.6rem}
+.steps{display:grid;gap:1.4rem;grid-template-columns:repeat(4,1fr)}
+.steps>div{border-top:2px solid var(--ink);padding-top:1rem}
+.steps b{display:block;font:800 3rem/1 "Playfair Display",sans-serif;color:transparent;-webkit-text-stroke:2px var(--ink);letter-spacing:-.04em}
+.steps h3,.bento h3{font:600 1.1rem "Playfair Display",sans-serif;margin:.8rem 0 .4rem}
+.steps p{margin:0;color:var(--muted)}
+.bento{display:grid;gap:1rem;grid-template-columns:repeat(3,1fr)}
+.bento>div{background:var(--card);border:2px solid var(--line);border-radius:1rem;padding:1.4rem;transition:transform .3s,border-color .3s}
+.bento>div:hover{transform:translateY(-4px);border-color:var(--ink)}
+.bento .big{grid-column:span 2;background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.bento h3{margin-top:0}.bento p{margin:0 0 1rem;opacity:.85}.bento .pr{font:800 1.5rem "Playfair Display",sans-serif;letter-spacing:-.03em}
+.stmt{font:600 clamp(1.7rem,4.6vw,3.3rem)/1.18 "Playfair Display",Georgia,serif;letter-spacing:-.03em;max-width:28ch;margin:0}
+.stmt span{opacity:.18;transition:opacity .35s}.stmt span.on{opacity:1}
+.team{display:grid;gap:1.2rem;grid-template-columns:repeat(3,1fr)}
+.av{width:4.2rem;height:4.2rem;border-radius:50%;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font:800 1.4rem "Playfair Display",sans-serif;margin-bottom:.8rem}
+.team h3{margin:0;font:600 1.1rem "Playfair Display",sans-serif}.team p{margin:.2rem 0 0;color:var(--muted)}
+.cta{background:var(--ink);color:var(--bg);border-radius:1.5rem;padding:clamp(1.8rem,5vw,3.5rem);display:flex;gap:1.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cta h2{margin:0;max-width:16ch}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.bento,.team{grid-template-columns:1fr}.bento .big{grid-column:auto}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1}.rv.in,.hero h1,.hero .lead,.hero .row,.stats{animation:none}.mq{animation:none}}
+
+/* ---- nail studio ---- */
+body{overflow-x:clip;background:var(--bg)}
+.bg{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(50rem 36rem at 90% -5%,#FFD3E2,transparent 65%),radial-gradient(40rem 34rem at -8% 42%,#FFE6EE,transparent 62%),radial-gradient(36rem 28rem at 100% 100%,#FFD9E6,transparent 60%),linear-gradient(180deg,#FFFFFF,#FFF1F5 60%,#FFE8F0)}
+.bg::after{content:"";position:absolute;inset:0;background:radial-gradient(rgba(214,51,108,.22) 1.4px,transparent 1.8px) 0 0/16px 16px;-webkit-mask:linear-gradient(115deg,transparent 55%,#000);mask:linear-gradient(115deg,transparent 55%,#000);opacity:.35}
+:root[data-theme="dark"] .bg{background:radial-gradient(50rem 36rem at 90% -5%,#5A2340,transparent 65%),radial-gradient(40rem 34rem at -8% 42%,#3A1830,transparent 62%),linear-gradient(180deg,#1E1118,#160B12)}
+header{background:rgba(255,247,249,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+:root[data-theme="dark"] header{background:rgba(30,17,24,.85)}
+.logo{color:var(--accent);letter-spacing:0;font-style:italic}
+section,.foot{border-top:1px solid var(--line)}
+section,.hero{position:relative}
+section>*,.hero>p,.hero>.row,.hero>h1,.stats{position:relative;z-index:1}
+[data-bg]::before{content:attr(data-bg);position:absolute;left:-1rem;top:clamp(.5rem,2vw,2rem);z-index:0;font:italic 800 clamp(4.5rem,15vw,12rem)/.9 "Playfair Display",Georgia,serif;color:transparent;-webkit-text-stroke:1.5px rgba(214,51,108,.16);pointer-events:none;user-select:none;white-space:nowrap}
+h1,h2,.stmt{letter-spacing:-.01em}h1{line-height:1.02}
+h2{padding-left:2.1rem;position:relative}
+h2::before{content:"";position:absolute;left:0;top:.2em;width:1.3rem;height:1.3rem;background:var(--accent);border-radius:50% 0 50% 0;transform:rotate(-10deg)}
+h2 i{font-style:italic;color:var(--accent)}
+.cta h2::before{display:none}.cta h2{padding-left:0}
+.wheel{position:absolute;background:var(--flower) center/contain no-repeat;filter:drop-shadow(0 12px 24px rgba(214,51,108,.25));transform:rotate(calc(var(--rot,0)*1deg))}
+.stage{position:absolute;right:-4rem;top:0;width:min(27rem,62vw);aspect-ratio:1}
+.stage .wheel{inset:0;width:100%;height:100%}
+.stage .wheel.s{inset:auto;left:-3rem;bottom:-2rem;width:36%;height:36%}
+.ghost{width:min(32rem,80vw);aspect-ratio:1;right:-12rem;top:50%;margin-top:-16rem;opacity:.22;z-index:0;filter:none}
+.ghost.r{right:auto;left:-14rem;top:60%;opacity:.18}
+.ghost.c{width:20rem;right:-4rem;left:auto;top:50%;margin-top:-10rem;opacity:.55}
+.btn{box-shadow:0 8px 20px rgba(214,51,108,.28)}.btn.alt{box-shadow:none;border-color:var(--accent);color:var(--accent)}
+.cta{position:relative;overflow:hidden;background:linear-gradient(120deg,#E8608A,#B02558);color:#fff;border:0;box-shadow:0 20px 50px rgba(214,51,108,.3)}
+.cta>*{position:relative;z-index:1}.cta .btn{background:#fff;color:#B02558;border-color:#fff;box-shadow:none}
+.total,.done{background:#3A1F2B;color:#FFF3F7;border:0}.total .sum{color:#FFB3CB}.done a{color:#FFB3CB!important}
+.chip,details,.contacts,.bento>div,input[type=text],input[type=tel],input[type=email],input[type=date],select,textarea{border-color:var(--line)}
+.chip:has(input:checked){border-color:var(--accent)}
+.steps>div{border-top:2px solid var(--accent)}.steps b{-webkit-text-stroke-color:var(--accent)}
+.bento .big{background:linear-gradient(135deg,#E8608A,#B02558);color:#fff;border-color:transparent;box-shadow:0 18px 40px rgba(214,51,108,.28)}
+.marq{border-color:var(--line)}.mq{color:var(--ink)}
+.revs{gap:3.2rem 1.6rem;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));padding-top:2.4rem}
+blockquote{position:relative;border:0;border-radius:1.4rem;background:var(--card);box-shadow:0 14px 36px rgba(214,51,108,.12);padding:3.2rem 1.6rem 1.4rem;display:flex;flex-direction:column;gap:1rem}
+blockquote.feat{background:linear-gradient(160deg,#E8608A,#B02558);color:#fff;box-shadow:0 18px 44px rgba(214,51,108,.35)}
+blockquote p{margin:0;flex:1}
+.ava{position:absolute;left:1.6rem;top:-2.1rem;width:4.2rem;height:4.2rem;border-radius:50%;display:grid;place-items:center;font:800 1.5rem "Playfair Display",serif;color:#fff;background:radial-gradient(circle at 30% 25%,#FFB3CB,#E8608A 60%,#B02558);border:3px solid var(--bg)}
+blockquote footer{margin:0;padding-top:1rem;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:flex-end;gap:.6rem;color:inherit}
+.feat footer{border-color:rgba(255,255,255,.3)}
+blockquote footer b{display:block;font-size:1.1rem;font-weight:500}blockquote footer small{opacity:.7;font-size:.8rem}
+.stars{color:#F5A524;letter-spacing:.1em}.feat .stars{color:#FFE9A8}
+@media (max-width:640px){
+html{scroll-padding-top:6.5rem}body{font-size:1rem}
+header .wrap{padding-top:.5rem;padding-bottom:.5rem;gap:.3rem}.logo{font-size:1.15rem}
+nav{width:100%;flex-wrap:nowrap;overflow-x:auto;gap:1.1rem;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+nav a{white-space:nowrap;padding:.55rem 0}.theme{flex:none;min-height:2.5rem}
+.wrap{padding:0 1rem}.hero{min-height:auto;padding:2rem 0 3rem}
+h1{font-size:clamp(2.4rem,12.5vw,3.3rem);max-width:9ch}
+.stage{right:-7rem;top:-1rem;opacity:.4;width:20rem}.ghost{opacity:.15}
+.row .btn{flex:1 1 100%;text-align:center}.btn{padding:1rem 1.4rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}.stats b{font-size:1.5rem}.stats span{display:block;font-size:.82rem;line-height:1.3}
+[data-bg]::before{font-size:24vw;left:-.4rem}h2{padding-left:1.7rem}h2::before{width:1.05rem;height:1.05rem}
+section{padding:2.6rem 0}.chip{padding:.7rem .8rem}.chip label{min-height:2.6rem}
+.contacts dl{grid-template-columns:1fr}.contacts dt{margin-top:.5rem}
+.cta{text-align:center;justify-content:center}.cta h2{max-width:none}.cta .btn{width:100%;text-align:center}
+input,select,textarea{font-size:16px}.cookie{left:.6rem;right:.6rem;padding:.8rem}.mq{font-size:1.1rem}
+.total .sum{font-size:2.4rem}}
+@media (prefers-reduced-motion:reduce){.wheel{transform:none}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+<header><div class="wrap"><div class="logo">Лепесток</div>
+<nav><a href="#services">Услуги</a><a href="#price">Цены</a><a href="#reviews">Отзывы</a><a href="#faq">Вопросы</a><a href="#contact">Контакты</a><button class="theme" id="theme" type="button">Тема</button></nav></div><div class="prog"></div></header>
+
+<div class="wrap">
+<div class="hero" data-bg="NAILS">
+<div class="stage" aria-hidden="true"><div class="wheel"></div><div class="wheel s" data-k="-.2"></div></div>
+<h1>Красивые руки каждый день.</h1>
+<p class="lead">Уютная студия маникюра в центре города. Маникюр, педикюр и дизайн, пока вы пьёте чай.</p>
+<div class="row"><a class="btn" href="#price">Рассчитать визит</a><a class="btn alt" href="#contact">Записаться</a></div>
+<div class="stats"><div><b data-n="4200">0</b><span>довольных клиенток с 2016 года</span></div><div><b data-n="2">0</b><span>часа на маникюр с покрытием</span></div><div><b data-n="14">0</b><span>дней гарантии на покрытие</span></div></div>
+</div>
+
+<div class="marq" aria-hidden="true"><div class="mq"><span>Маникюр</span><span>Педикюр</span><span>Гель-лак</span><span>Дизайн</span><span>Наращивание</span><span>SPA-уход</span></div></div>
+
+<section id="how" data-bg="STEPS"><div class="eyebrow">01 · Как это работает</div><h2>От записи до <i>идеальных</i> ногтей</h2>
+<div class="steps"><div><b>01</b><h3>Записываетесь</h3><p>Оставьте заявку на сайте или напишите в мессенджер, подберём удобное время.</p></div><div><b>02</b><h3>Обсуждаем</h3><p>Мастер уточнит форму, цвет и дизайн и заранее назовёт стоимость.</p></div><div><b>03</b><h3>Делаем</h3><p>Работаем стерильными инструментами. Маникюр с покрытием занимает около двух часов.</p></div><div><b>04</b><h3>Любуетесь</h3><p>Показываем результат и советуем уход. На покрытие даём гарантию 14 дней.</p></div></div></section>
+
+<section id="services" data-bg="MENU"><div class="eyebrow">02 · Что мы делаем</div><h2>Услуги и <i>цены</i></h2>
+<div class="bento"><div class="big"><h3>Маникюр с гель-лаком</h3><p>Обработка, выравнивание, покрытие в 2 слоя и укрепление. Ногти выглядят свежо до трёх недель.</p><div class="pr">2&nbsp;900&nbsp;₽</div></div><div><h3>Классический маникюр</h3><p>Аккуратная форма и уход за кутикулой.</p><div class="pr">1&nbsp;500&nbsp;₽</div></div><div><h3>Педикюр</h3><p>Комплексный уход за стопами и ногтями.</p><div class="pr">2&nbsp;800&nbsp;₽</div></div><div><h3>Дизайн ногтей</h3><p>Рисунки, стразы, втирка, френч.</p><div class="pr">600&nbsp;₽</div></div><div><h3>Снятие покрытия</h3><p>Бережно, без повреждения ногтя.</p><div class="pr">500&nbsp;₽</div></div><div><h3>Парафинотерапия</h3><p>Мягкая и увлажнённая кожа рук.</p><div class="pr">700&nbsp;₽</div></div></div></section>
+
+<section id="about" data-bg="ABOUT"><div class="wheel ghost" data-k="-.05" aria-hidden="true"></div><div class="eyebrow">03 · Наш подход</div><p class="stmt">Мы не навязываем лишних услуг. Сначала слушаем, чего вы хотите, и только потом берёмся за пилочку.</p></section>
+
+<section id="price" data-bg="PRICE"><h2>Сколько это будет <i>стоить</i></h2>
+<div class="grid2"><div id="list" role="group" aria-label="Выберите работы"></div>
+<div class="total" aria-live="polite"><div class="sum" id="sum">0 ₽</div><p id="note">Отметьте нужные работы слева.</p>
+<div class="row"><a class="btn" href="#contact">Записаться с этим списком</a></div></div></div></section>
+
+<section id="team" data-bg="MASTERS"><div class="eyebrow">05 · Мастера</div><h2>Кто будет <i>работать</i></h2>
+<div class="team"><div><div class="av">А</div><h3>Алина</h3><p>Топ-мастер, 9 лет опыта</p></div><div><div class="av">И</div><h3>Ирина</h3><p>Администратор и запись</p></div><div><div class="av">С</div><h3>София</h3><p>Педикюр и SPA-уход</p></div></div></section>
+
+<section id="reviews" data-bg="REVIEW"><div class="wheel ghost r" data-k=".06" aria-hidden="true"></div><h2>Отзывы гостей <i>нашей</i> студии.</h2>
+<div class="revs"><blockquote class="feat"><div class="ava">А</div><p>Пришла по совету подруги и осталась) Мастер всё показала, предложила форму под мои руки. Покрытие держится уже третью неделю, светло, чисто и очень уютно. Вернусь обязательно!</p><footer><div><b>Анастасия К.</b><small>Постоянная клиентка</small></div><span class="stars" role="img" aria-label="5 из 5">★★★★★</span></footer></blockquote><blockquote class=""><div class="ava">И</div><p>Давно искала мастера, который не навязывает лишнее. Здесь честная цена до начала работы, аккуратные кутикулы и красивый дизайн. Атмосфера как в салоне красоты, только без суеты.</p><footer><div><b>Ирина М.</b><small>Клиентка студии</small></div><span class="stars" role="img" aria-label="5 из 5">★★★★★</span></footer></blockquote><blockquote class=""><div class="ava">М</div><p>Записалась на маникюр с педикюром и впервые за долгое время выдохнула) Есть чай, Wi-Fi и мягкое кресло. Рекомендую всем девочкам!</p><footer><div><b>Мария С.</b><small>Мама двоих</small></div><span class="stars" role="img" aria-label="5 из 5">★★★★★</span></footer></blockquote></div></section>
+
+<section id="faq" data-bg="FAQ"><h2>Частые <i>вопросы</i></h2>
+<details><summary>Нужно ли записываться заранее?</summary><p>Лучше записаться: так мы выделим вам время и мастера. При свободных окошках принимаем и без записи.</p></details><details><summary>Сколько длится визит?</summary><p>Классический маникюр около часа, с покрытием около двух, педикюр 1,5–2 часа.</p></details><details><summary>Как вы стерилизуете инструменты?</summary><p>Каждый набор проходит дезинфекцию и стерилизацию в сухожаровом шкафу и выдаётся в крафт-пакете.</p></details><details><summary>Есть ли гарантия на покрытие?</summary><p>Да, 14 дней. Если покрытие отошло по нашей вине, исправим бесплатно.</p></details></section>
+
+<section id="cta"><div class="cta"><div class="wheel ghost c" data-k=".1" aria-hidden="true"></div><h2>Пора на маникюр? Приходите.</h2><a class="btn" href="#contact">Записаться</a></div></section>
+
+<section id="contact" data-bg="CONTACT"><h2>Запись и <i>контакты</i></h2>
+<div class="grid2">
+<div><form id="form" novalidate>
+<div class="two"><label class="f">Имя<input type="text" name="name" required placeholder=" " autocomplete="name" maxlength="60"></label>
+<label class="f">Телефон<input type="tel" name="phone" required placeholder="+7 900 000-00-00" autocomplete="tel" inputmode="tel" maxlength="20"></label></div>
+<label class="f">Email<input type="email" name="email" placeholder=" " autocomplete="email" maxlength="80"></label>
+<div class="two"><label class="f">Дата<input type="date" name="date" required></label>
+<label class="f">Время<select name="time"><option>9:00–12:00</option><option>12:00–15:00</option><option>15:00–19:00</option></select></label></div>
+<label class="f">Услуга<select name="bike"><option>Маникюр</option><option>Маникюр с гель-лаком</option><option>Педикюр</option><option>Маникюр и педикюр</option></select></label>
+<label class="f">Комментарий<textarea name="msg" rows="3" placeholder=" " maxlength="500"></textarea></label>
+<label class="cbox"><input type="checkbox" name="call"> Перезвоните мне для подтверждения</label>
+<label class="cbox"><input type="checkbox" name="consent"> Я согласен на обработку персональных данных и ознакомлен с <a href="/privacy.html" target="_blank" rel="noopener">политикой</a></label>
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+<button class="btn" type="submit">Отправить заявку</button></form>
+<div id="result" aria-live="polite"></div></div>
+
+<div class="contacts"><span class="today" id="today"></span>
+<dl><dt>Адрес</dt><dd>ул. Примерная, 12, 2 этаж</dd>
+<dt>Телефон</dt><dd><a href="tel:+79000000000">+7 (900) 000-00-00</a></dd>
+<dt>Email</dt><dd><a href="mailto:hello@lepestok.example">hello@lepestok.example</a></dd>
+<dt>Мессенджер</dt><dd><a href="https://t.me/Touilette" target="_blank" rel="noopener">@Touilette</a></dd>
+<dt>Пн–Пт</dt><dd>9:00–19:00</dd><dt>Сб</dt><dd>10:00–16:00</dd><dt>Вс</dt><dd>выходной</dd></dl>
+<button class="btn alt" id="copy" type="button">Скопировать телефон</button></div>
+</div></section>
+
+<div class="foot">© Лепесток. Демо-страница: студия и контакты вымышлены. <a href="/privacy.html" style="color:inherit">Политика обработки персональных данных</a></div>
+</div>
+<div class="cookie" id="cookie" hidden role="dialog" aria-label="Cookie"><p>Сайт может использовать cookie для статистики посещений. Разрешить? Подробнее в <a href="/privacy.html">политике</a>.</p><div class="row"><button class="btn" id="ck-yes" type="button">Принять</button><button class="btn alt" id="ck-no" type="button">Отклонить</button></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const items=[["Классический маникюр",1500,60],["Маникюр с гель-лаком",2900,100],["Педикюр",2800,100],["Дизайн ногтей",600,20],["Снятие покрытия",500,20],["Парафинотерапия",700,25]];
+const $=s=>document.querySelector(s),list=$("#list");
+let picked=[];
+items.forEach(([n,p],i)=>{const d=document.createElement("div");d.className="chip";
+d.innerHTML=`<label><input type="checkbox" data-i="${i}">${n}</label><span class="p">${p.toLocaleString("ru-RU")} ₽</span>`;list.appendChild(d)});
+list.addEventListener("change",()=>{let s=0,t=0;picked=[];
+list.querySelectorAll("input:checked").forEach(x=>{const it=items[x.dataset.i];s+=it[1];t+=it[2];picked.push(it[0])});
+$("#sum").textContent=s.toLocaleString("ru-RU")+" ₽";
+$("#note").textContent=picked.length?`Примерно ${t} минут в кресле. Точную цену назовём на консультации.`:"Отметьте нужные работы слева."});
+
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");setTimeout(()=>e.classList.remove("on"),2200)}
+$("#copy").onclick=async()=>{try{await navigator.clipboard.writeText("+7 (900) 000-00-00");toast("Телефон скопирован")}catch(e){toast("Номер: +7 (900) 000-00-00")}};
+
+const days=["воскресенье","понедельник","вторник","среда","четверг","пятница","суббота"],now=new Date(),h=now.getHours(),dw=now.getDay();
+const open=dw>=1&&dw<=5?h>=9&&h<19:dw===6?h>=10&&h<16:false;
+$("#today").textContent=`Сегодня ${days[dw]}: ${open?"открыто":"закрыто"}`;
+const di=document.querySelector("input[name=date]");const iso=x=>x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0");
+di.min=iso(now);const maxD=new Date(now);maxD.setDate(maxD.getDate()+60);di.max=iso(maxD);
+const NAME_RE=/^[\p{L}][\p{L}\s'’.-]{1,59}$/u,MAIL_RE=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+function validate(d){
+  if(!NAME_RE.test(d.get("name").trim()))return"Введите имя буквами, от 2 символов";
+  const ph=d.get("phone").replace(/\D/g,"");
+  if(!/^(?:7|8)?[2-9]\d{9}$/.test(ph)||/^(\d)\1+$/.test(ph))return"Введите телефон в формате +7 900 000-00-00";
+  const em=d.get("email").trim();if(em&&!MAIL_RE.test(em))return"Проверьте адрес почты";
+  const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(d.get("date")||"");if(!m)return"Выберите дату";
+  const dt=new Date(+m[1],+m[2]-1,+m[3]);
+  if(dt.getFullYear()!==+m[1]||dt.getMonth()!==+m[2]-1||dt.getDate()!==+m[3])return"Такой даты не существует";
+  const t0=new Date(now.getFullYear(),now.getMonth(),now.getDate()),diff=Math.round((dt-t0)/864e5);
+  if(diff<0)return"Дата уже прошла";
+  if(diff>60)return"Записываем не дальше чем на 60 дней вперёд";
+  if(dt.getDay()===0)return"В воскресенье мы не работаем, выберите другой день";
+  if(!d.get("consent"))return"Поставьте галочку согласия на обработку персональных данных";
+  return"";
+}
+
+$("#form").addEventListener("submit",async e=>{e.preventDefault();const f=e.target,d=new FormData(f);
+const err0=validate(d);if(err0){toast(err0);return}
+const btn=f.querySelector("button[type=submit]"),res=$("#result");btn.disabled=true;btn.textContent="Отправляем…";
+const sum=items.filter(i=>picked.includes(i[0])).reduce((a,i)=>a+i[1],0);
+const payload={name:d.get("name"),phone:d.get("phone"),email:d.get("email"),date:d.get("date"),time:d.get("time"),bike:d.get("bike"),msg:d.get("msg"),call:!!d.get("call"),consent:!!d.get("consent"),works:picked,total:sum,website:d.get("website")||""};
+try{
+  const r=await fetch("/api/lead.php",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
+  if(r.status===400){const j=await r.json().catch(()=>({}));btn.disabled=false;btn.textContent="Отправить заявку";toast(j.error||"Проверьте данные формы");return}
+  if(!r.ok)throw new Error("bad status");
+  f.hidden=true;
+  res.innerHTML='<div class="done"><h3>Спасибо, заявка принята</h3><p>Мы скоро с вами свяжемся.</p></div>';
+}catch(err){
+  btn.disabled=false;btn.textContent="Отправить заявку";
+  res.innerHTML='<div class="done"><h3>Не удалось отправить</h3><p>Попробуйте ещё раз или напишите нам в <a style="color:var(--accent)" href="https://t.me/Touilette" target="_blank" rel="noopener">Telegram</a>.</p></div>';
+}
+res.scrollIntoView({behavior:"smooth",block:"nearest"})});
+
+let ck=null;try{ck=localStorage.getItem("cookie-consent")}catch(e){}
+function onCookieConsent(){/* Сюда добавляйте код аналитики (например, Яндекс Метрики): он запустится только после согласия. */}
+if(ck==="yes")onCookieConsent();else if(ck!=="no")$("#cookie").hidden=false;
+const setCk=v=>{try{localStorage.setItem("cookie-consent",v)}catch(e){}$("#cookie").hidden=true;if(v==="yes")onCookieConsent()};
+$("#ck-yes").onclick=()=>setCk("yes");$("#ck-no").onclick=()=>setCk("no");
+$("#theme").onclick=()=>{const r=document.documentElement;r.dataset.theme=r.dataset.theme==="light"?"dark":"light"};
+
+document.querySelectorAll("[data-n]").forEach(el=>{const to=+el.dataset.n,t0=performance.now();
+const step=t=>{const k=Math.min((t-t0)/1200,1);el.textContent=Math.round(to*(1-Math.pow(1-k,3))).toLocaleString("ru-RU");if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)});
+
+// ---- scroll effects ----
+(function(){
+const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches,root=document.documentElement;
+const mq=$(".mq");mq.innerHTML+=mq.innerHTML;
+const stmt=$(".stmt");stmt.innerHTML=stmt.textContent.split(" ").map(w=>"<span>"+w+"</span>").join(" ");
+const words=[...stmt.children];
+if(reduce)words.forEach(w=>w.classList.add("on"));
+else{
+  document.querySelectorAll("section>h2,.eyebrow,.steps>div,.bento>div,.team>div,.chip,.total,.revs>blockquote,details,.contacts,#form,.cta").forEach(el=>{
+    el.style.setProperty("--d",Math.min([...el.parentElement.children].indexOf(el),6)*0.08+"s");el.classList.add("rv")});
+  if("IntersectionObserver" in window){
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12,rootMargin:"0px 0px -6% 0px"});
+    document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+  }else document.querySelectorAll(".rv").forEach(el=>el.classList.add("in"));
+}
+const wheel=$(".wheel"),prog=$(".prog");
+function onScroll(){
+  const y=scrollY,max=root.scrollHeight-innerHeight;
+  prog.style.setProperty("--p",max>0?y/max:0);
+  if(reduce)return;
+  document.querySelectorAll(".wheel").forEach(w=>w.style.setProperty("--rot",y*(w.dataset.k||.12)));
+  const r=stmt.getBoundingClientRect(),k=Math.min(1,Math.max(0,(innerHeight*0.85-r.top)/(innerHeight*0.55+r.height)));
+  const n=Math.round(k*words.length);words.forEach((w,i)=>w.classList.toggle("on",i<n));
+}
+addEventListener("scroll",()=>requestAnimationFrame(onScroll),{passive:true});onScroll();
+})();
+</script>
+</body>
+</html>
